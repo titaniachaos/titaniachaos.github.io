@@ -54,7 +54,7 @@ onUnmounted(() => { document.documentElement.lang = lang.value })
         До метро „Сердика“, изход „Западна порта“<br>
       </p>
     </div>
-    <img class="sofia-portrait" src="/images/sofia-clown-invitation.webp" width="600" height="995" alt="Титания с микрофон и вдигната ръка">
+    <img class="sofia-portrait" src="/images/sofia-clown-invitation.webp" width="450" height="746" alt="Титания с микрофон и вдигната ръка">
   </header>
   <div class="sofia-letter">
     <p>Ехо!</p>

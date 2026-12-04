@@ -1,6 +1,6 @@
 ---
 title: Да поиграем отново!
-description: Три часа клоунстване с Титания в София на 4.12.26 от 17:00 ч.
+description: Работилницата ще се проведе! Никос замества Титания — 4.12.26, 17:00–20:00 ч., NEXUS Space, София.
 layout: false
 robots: noindex, nofollow
 search: false
@@ -24,11 +24,29 @@ onUnmounted(() => { document.documentElement.lang = lang.value })
     <a class="sofia-brand" href="/bg/">Titania Chaos</a>
     <a class="sofia-language" href="#english" lang="en">Read in English</a>
   </div>
+  <section class="nikos-update" aria-labelledby="nikos-title">
+    <div>
+      <p class="nikos-label">ВАЖНА ПРОМЯНА · 4 ДЕКЕМВРИ</p>
+      <h2 id="nikos-title">Работилницата ще се проведе!</h2>
+      <p class="nikos-lead">Клоунската щафета поема Никос.</p>
+      <p>Титания бе покосена от група бацили — нещо, за което последните ще платят с живота си. За щастие обаче щафетата поема един особено достоен заместник.</p>
+      <p><strong>Никос</strong>, освен че е грък и <strong>много талантлив</strong>, има богат опит в импровизацията, клоунадата, фламенкото и какво ли още не.</p>
+      <p>Заповядайте днес, <strong>4 декември, от 17:00 до 20:00 ч. в NEXUS Space</strong> за три часа игра и разтуха.</p>
+    </div>
+    <figure>
+      <img src="/images/sofia-nikos-portrait.webp" width="600" height="1067" alt="Никос с раирана тениска и червени тиранти">
+      <figcaption>© Цирколюция 2026</figcaption>
+    </figure>
+  </section>
+  <figure class="nikos-action">
+    <img src="/images/sofia-nikos-audience.webp" width="900" height="1600" alt="Никос с червен нос сред публика">
+    <figcaption>© Цирколюция 2026</figcaption>
+  </figure>
   <header class="sofia-poster">
     <div class="sofia-poster-copy">
       <p class="sofia-kicker">Клоунско ателие · София</p>
       <h1>Да поиграем отново!</h1>
-      <p class="sofia-subtitle">Три часа клоунстване с Титания в София</p>
+      <p class="sofia-subtitle">Три часа клоунстване с <del>Титания</del> <strong>Никос</strong> в София</p>
       <p class="sofia-details">
         <strong>Петък, 4 декември 2026 г., 17:00–20:00 ч.</strong><br>
         <a class="sofia-venue-link" href="https://nexusspace.eu" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 6h14M5 18h14"/></svg><span>Nexus Space | Urban recovery hub</span></a><br>
@@ -40,7 +58,7 @@ onUnmounted(() => { document.documentElement.lang = lang.value })
   </header>
   <div class="sofia-letter">
     <p>Ехо!</p>
-    <p>Отново съм в София! Хайде да се съберем за три часа игра, импровизация и смях. Ще се разтоварим от напрежението, за да си върнем усещането за лекота и радост.</p>
+    <p>Хайде да се съберем за три часа игра, импровизация и смях. Ще се разтоварим от напрежението, за да си върнем усещането за лекота и радост.</p>
     <p><strong>Какво ще правим?</strong></p>
     <p>Чрез игри и упражнения ще търсим комичното в обикновените ситуации и начини да се свързваме със себе си и с другите. Освен това ще се нарадваме на собствената си глупост и човечност. С една дума – ще е яко!</p>
     <p>Не е нужен опит в театъра или клоунадата. Работилницата е за любители и професионалисти.</p>
@@ -52,9 +70,18 @@ onUnmounted(() => { document.documentElement.lang = lang.value })
   </div>
   <section id="english" lang="en" tabindex="-1" aria-labelledby="english-title">
     <h2 id="english-title">Let’s play again!</h2>
-    <p class="sofia-subtitle">Three hours of clowning with Titania in Sofia</p>
+    <p class="sofia-subtitle">Three hours of clowning with <del>Titania</del> <strong>Nikos</strong> in Sofia</p>
+    <section class="nikos-english-update" aria-labelledby="nikos-english-title">
+      <p class="nikos-label">IMPORTANT UPDATE · 4 DECEMBER</p>
+      <h3 id="nikos-english-title">The workshop is going ahead!</h3>
+      <p><strong>Nikos is taking over the clowning baton.</strong></p>
+      <p>Titania has been struck down by a gang of germs — something the culprits will pay for with their lives. Fortunately, a particularly worthy replacement is taking over.</p>
+      <p><strong>Nikos</strong>, besides being Greek and <strong>very talented</strong>, has extensive experience in improvisation, clowning, flamenco and much more.</p>
+      <p>Join us today, <strong>4 December, from 17:00 to 20:00 at NEXUS Space</strong>, for three hours of play and light relief.</p>
+      <p class="nikos-credit">Photos above · © Cirkolution 2026</p>
+    </section>
     <p>Hey!</p>
-    <p>I’m back in Sofia! Let’s get together for three hours of play, improvisation and laughter. We’ll let go of tension and rediscover a sense of ease and joy.</p>
+    <p>Let’s get together for three hours of play, improvisation and laughter. We’ll let go of tension and rediscover a sense of ease and joy.</p>
     <p><strong>What will we do?</strong></p>
     <p>Through games and exercises, we’ll look for the funny side of everyday situations and ways to connect with ourselves and each other. We’ll also revel in our own silliness and humanity. In a word — it’ll be awesome!</p>
     <p>No theatre or clowning experience is needed. The workshop is for amateurs and professionals alike.</p>
@@ -76,6 +103,58 @@ onUnmounted(() => { document.documentElement.lang = lang.value })
 </main>
 
 <style>
+.nikos-update {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
+  gap: 2rem;
+  margin: 1.2rem 0 2rem;
+  padding: 1.5rem 0;
+  border-top: 3px solid var(--vp-c-brand-1);
+  border-bottom: 1px solid var(--vp-c-brand-1);
+}
+.nikos-update figure, .nikos-action { margin: 0; }
+.nikos-update h2, .nikos-english-update h3 {
+  color: var(--vp-c-brand-1);
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  line-height: 1.12;
+  margin: 0.5rem 0;
+  letter-spacing: -0.03em;
+}
+.nikos-update p { font-size: 1rem; line-height: 1.55; }
+.sofia-invitation .nikos-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  color: var(--vp-c-brand-1);
+  margin-top: 0;
+}
+.nikos-update .nikos-lead { font-weight: 650; font-size: 1.15rem; }
+.nikos-update img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  object-position: 50% 62%;
+}
+.nikos-update figcaption, .nikos-action figcaption, .nikos-credit {
+  font-size: 0.75rem;
+  color: var(--vp-c-text-2);
+  margin-top: 0.35rem;
+}
+.nikos-action { margin-bottom: 2rem; }
+.nikos-action img {
+  display: block;
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  object-position: 50% 49%;
+}
+.sofia-subtitle del { text-decoration-thickness: 2px; opacity: 0.8; }
+@media (max-width: 640px) {
+  .nikos-update { grid-template-columns: 1fr; gap: 1rem; }
+  .nikos-update img { height: 320px; object-position: 50% 52%; }
+  .nikos-action img { height: 320px; }
+}
+
 .sofia-invitation {
   max-width: 64rem;
   margin-inline: auto;

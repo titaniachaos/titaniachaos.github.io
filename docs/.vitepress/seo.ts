@@ -205,9 +205,7 @@ function serviceNodes(slug: string, hreflang: string, lang: Lang) {
 }
 
 export function buildHead(ctx: TransformContext, siteConfig: SiteConfig): HeadConfig[] {
-  if (ctx.page === 'clown-sofia.md') {
-    return [['meta', { name: 'robots', content: 'noindex, nofollow' }]]
-  }
+  const isSofiaWorkshop = ctx.page === 'clown-sofia.md'
   const urlPath = toUrlPath(ctx.page)
 
   // The 404 page has no canonical URL of its own and must not be indexed.
@@ -215,7 +213,8 @@ export function buildHead(ctx: TransformContext, siteConfig: SiteConfig): HeadCo
     return [['meta', { name: 'robots', content: 'noindex, follow' }]]
   }
 
-  const { locale, slug } = splitLocale(urlPath)
+  const { locale: routeLocale, slug } = splitLocale(urlPath)
+  const locale = isSofiaWorkshop ? LOCALES[1] : routeLocale
   const params = ctx.pageData.params as { w1?: string } | undefined
 
   // Picture filters remain useful, shareable browsing views, but they are not
@@ -230,7 +229,7 @@ export function buildHead(ctx: TransformContext, siteConfig: SiteConfig): HeadCo
   }
 
   const canonical = `${HOSTNAME}${urlPath}`
-  const alternates = existingAlternates(slug, siteConfig.pages)
+  const alternates = isSofiaWorkshop ? [] : existingAlternates(slug, siteConfig.pages)
 
   const copy = COPY[locale.lang]
   const imageKey: ImageKey = PAGE_IMAGE[slug] ?? 'titania-chaos-home-card.jpg'

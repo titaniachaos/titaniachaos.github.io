@@ -1,289 +1,450 @@
 ---
-title: Да поиграем отново!
-description: Работилницата ще се проведе! Никос замества Титания — 4.12.26, 17:00–20:00 ч., NEXUS Space, София.
+title: Клоунски ателиета в София | Титания Хаос
+titleTemplate: false
+description: Клоунски ателиета за проветрение на душата с Титания Хаос в София. Предстоящи срещи, клоунада, физическа комедия и хроника на ателиетата от 2022 г. насам.
 layout: false
-robots: noindex, nofollow
 search: false
 ---
 
 <script setup>
-import { onMounted, onUnmounted, watchPostEffect } from 'vue'
+import { onMounted, watchPostEffect } from 'vue'
 import { useData } from 'vitepress'
 
-const { lang } = useData()
+const { frontmatter, lang, page } = useData()
 
-// The root route defaults to English. Keep the standalone invitation in Bulgarian after hydration.
 onMounted(() => {
-  watchPostEffect(() => { document.documentElement.lang = 'bg' })
+  watchPostEffect(() => {
+    document.documentElement.lang = page.value.relativePath === 'clown-sofia.md' ? 'bg' : lang.value
+  })
 })
-onUnmounted(() => { document.documentElement.lang = lang.value })
 </script>
 
-<main class="sofia-invitation" lang="bg">
-  <div class="sofia-masthead">
-    <a class="sofia-brand" href="/bg/">Titania Chaos</a>
-    <a class="sofia-language" href="#english" lang="en">Read in English</a>
+<main class="sofia-workshops">
+
+<section class="sofia-language" id="bulgarian" lang="bg" tabindex="-1" aria-labelledby="bg-title">
+
+<header class="sofia-masthead">
+  <a class="sofia-brand" href="/bg/">Titania Chaos</a>
+  <a lang="en" href="#english">Read in English</a>
+</header>
+
+<header class="sofia-hero">
+  <div>
+    <h1 class="sofia-title" id="bg-title">Да поиграем!</h1>
+    <p>Клоунски ателиета за проветрение на душата с Титания Хаос в София</p>
   </div>
-  <section class="nikos-update" aria-labelledby="nikos-title">
-    <div>
-      <p class="nikos-label">ВАЖНА ПРОМЯНА · 4 ДЕКЕМВРИ</p>
-      <h2 id="nikos-title">Работилницата ще се проведе!</h2>
-      <p class="nikos-lead">Клоунската щафета поема Никос.</p>
-      <p>Титания бе покосена от група бацили — нещо, за което последните ще платят с живота си. За щастие обаче щафетата поема един особено достоен заместник.</p>
-      <p><strong>Никос</strong>, освен че е грък и <strong>много талантлив</strong>, има богат опит в импровизацията, клоунадата, фламенкото и какво ли още не.</p>
-      <p>Заповядайте днес, <strong>4 декември, от 17:00 до 20:00 ч. в NEXUS Space</strong> за три часа игра и разтуха.</p>
-    </div>
-    <figure>
-      <img src="/images/sofia-nikos-portrait.webp" width="600" height="1067" alt="Никос с раирана тениска и червени тиранти">
-      <figcaption>© Цирколюция 2026</figcaption>
-    </figure>
-  </section>
-  <figure class="nikos-action">
-    <img src="/images/sofia-nikos-audience.webp" width="900" height="1600" alt="Никос с червен нос сред публика">
-    <figcaption>© Цирколюция 2026</figcaption>
-  </figure>
-  <header class="sofia-poster">
-    <div class="sofia-poster-copy">
-      <p class="sofia-kicker">Клоунско ателие · София</p>
-      <h1>Да поиграем отново!</h1>
-      <p class="sofia-subtitle">Три часа клоунстване с <del>Титания</del> <strong>Никос</strong> в София</p>
-      <p class="sofia-details">
-        <strong>Петък, 4 декември 2026 г., 17:00–20:00 ч.</strong><br>
-        <a class="sofia-venue-link" href="https://nexusspace.eu" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 6h14M5 18h14"/></svg><span>Nexus Space | Urban recovery hub</span></a><br>
-        <a class="sofia-venue-link" href="https://www.google.com/maps/search/?api=1&amp;query=%D1%83%D0%BB.+%D0%9A%D0%BD%D1%8F%D0%B7+%D0%91%D0%BE%D1%80%D0%B8%D1%81+I+121%2C+%D0%A1%D0%BE%D1%84%D0%B8%D1%8F" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>ул. „Княз Борис I“ №121, София</span></a><br>
-        До метро „Сердика“, изход „Западна порта“<br>
-      </p>
-    </div>
-    <img class="sofia-portrait" src="/images/sofia-clown-invitation.webp" width="450" height="746" alt="Титания с микрофон и вдигната ръка">
-  </header>
-  <div class="sofia-letter">
-    <p>Ехо!</p>
-    <p>Хайде да се съберем за три часа игра, импровизация и смях. Ще се разтоварим от напрежението, за да си върнем усещането за лекота и радост.</p>
-    <p><strong>Какво ще правим?</strong></p>
-    <p>Чрез игри и упражнения ще търсим комичното в обикновените ситуации и начини да се свързваме със себе си и с другите. Освен това ще се нарадваме на собствената си глупост и човечност. С една дума – ще е яко!</p>
-    <p>Не е нужен опит в театъра или клоунадата. Работилницата е за любители и професионалисти.</p>
-    <p>Ела с удобни дрехи, в които можеш да се движиш свободно.</p>
-    <p>Ако още не сме играли заедно, виж <a class="sofia-info-link" href="/bg/workshops">повече за клоунските ми работилници</a>.</p>
-    <p>Участието е отворено за всички поканени, независимо от възможността за плащане. Ако можеш и искаш да дадеш нещо, 35 € са ориентир. Сумата избираш самостоятелно, а плащането е през <a class="sofia-payment" href="https://revolut.me/titaniachaos">Revolut</a> или в брой на място.</p>
-    <a class="contact-button" href="mailto:agent@tatianapetkova.com?subject=%D0%98%D1%81%D0%BA%D0%B0%D0%BC%20%D0%B4%D0%B0%20%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%B2%D0%B0%D0%BC%20%D0%B2%20%D0%BA%D0%BB%D0%BE%D1%83%D0%BD%D1%81%D0%BA%D0%B0%D1%82%D0%B0%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8%D0%BB%D0%BD%D0%B8%D1%86%D0%B0%20%D0%B2%20%D0%A1%D0%BE%D1%84%D0%B8%D1%8F">Искам да участвам!</a>
-    <p class="sofia-registration-note">За записване е достатъчен и празен имейл — ще ти отговоря с потвърждение.</p>
+  <img src="/images/sofia-clown-invitation.webp" width="450" height="746" alt="Титания с микрофон и вдигната ръка">
+</header>
+
+Ехо!
+
+През ноември 2022 г. организирах първото си клоунско ателие в София. Оттогава насам работя за това клоунадата да намери своето място в родната ми София. Както можеше да се очаква, намерих приятели и съмишленици, с които да вилнеем и да разпространяваме най-човешкото, което имаме като вид: усмивката!
+
+За мен особено ценни са моментите, в които между хората възниква нещо непредвидено и всички се разсмиваме, без никой да е имал намерение да бъде смешен.
+
+В клоунските ателиета чрез игри и упражнения изследваме комичното в обикновените житейски ситуации. Работим с тялото, погледа, емоциите и въображението си, импровизираме и търсим начини да се свързваме с партньора и публиката. Освен това се нарадваме на собствената си глупост и човечност. Едно от любимите ми занимания като клоун е да намирам сложни решения на прости проблеми. За клоуна дори сядането на стол може да се превърне в приключение.
+
+Не е необходим предварителен опит в театъра или клоунадата. Добре дошли са както любители, така и професионалисти, които искат да обогатят работния си инструментариум.
+
+Ако си любопитен какво се случва в едно клоунско ателие, заповядай да поиграем заедно (или [прочети тук](/bg/blog/clownworkshop))!
+
+<div class="sofia-upcoming">
+
+<h2 id="bg-upcoming">Кога ще играем отново?</h2>
+
+Може би през март 2027 г. Ще обявя датата поне месец предварително.
+
+Ако искаш да ти пиша, когато има нова дата, драсни ми един имейл. А ако познаваш някого, с когото би ти било приятно да поиграеш, сподели тази страница.
+
+<a class="sofia-cta" href="mailto:agent@tatianapetkova.com?subject=%D0%98%D1%81%D0%BA%D0%B0%D0%BC%20%D0%B4%D0%B0%20%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B0%20%D0%BF%D0%BE%D0%BA%D0%B0%D0%BD%D0%B0%20%D0%B7%D0%B0%20%D1%81%D0%BB%D0%B5%D0%B4%D0%B2%D0%B0%D1%89%D0%BE%D1%82%D0%BE%20%D0%BA%D0%BB%D0%BE%D1%83%D0%BD%D1%81%D0%BA%D0%BE%20%D0%B0%D1%82%D0%B5%D0%BB%D0%B8%D0%B5%20%D0%B2%20%D0%A1%D0%BE%D1%84%D0%B8%D1%8F">Искам да получа покана!</a>
+
+</div>
+
+<h2 id="bg-archive">Къде сме играли досега</h2>
+
+От първото ателие в Каза Либри през 2022 г. насам клоунадата ме среща с хора от най-различни възрасти и професии. Някои от срещите ни са отворени за всички желаещи, други се провеждат в рамките на театрални школи и фестивали. Междувременно се оформи и малка общност, която продължава да тренира самостоятелно.
+
+<nav class="sofia-years" aria-label="Към година"><a href="#bg-2026">2026</a> <a href="#bg-2025">2025</a> <a href="#bg-2024">2024</a> <a href="#bg-2023">2023</a> <a href="#bg-2022">2022</a></nav>
+
+<h3 class="sofia-year" id="bg-2026">2026</h3>
+
+<h4 class="sofia-event">4 декември 2026 г. | NEXUS Space, София</h4>
+
+Този път Титания бе покосена от група бацили. За щастие Никос се отзова и пое воденето на ателието.
+
+В продължение на три часа участниците експериментираха с походки, предмети и импровизирани ситуации. Един нежелан телефонен разговор, една странна среща в чакалнята и два стола се превърнаха в повод за сценична игра.
+
+Благодаря ти, Никос!
+
+<h4 class="sofia-event">25–27 септември 2026 г. | <a href="https://cirkolution.com/">ЦИРКОЛЮЦИЯ! Мини Арт Фест 15</a></h4>
+
+За трета поредна година клоунско ателие с Титания Хаос бе част от програмата на международния фестивал за съвременен и социален цирк в Топлоцентрала.
+
+<h3 class="sofia-year" id="bg-2025">2025</h3>
+
+<h4 class="sofia-event">2–5 октомври 2025 г. | <a href="https://2025.cirkolution.com/">ЦИРКОЛЮЦИЯ! Мини Арт Фест 14</a></h4>
+
+Две ателиета за любителите на клоунадата в рамките на фестивала Цирколюция в Топлоцентрала.
+
+<h4 class="sofia-event">16 март 2025 г. | ШиЗи ХаоС, София</h4>
+
+Пет часа, посветени на хумора, клоунадата и физическата комедия в пространството на [ШиЗи ХаоС](https://www.shizi.bg).
+
+<h4 class="sofia-event">1–2 февруари 2025 г. | Театрална компания „Патиланци“, Русе</h4>
+
+По покана на режисьорката Деница Дончева гостувах на младите театрали от [„Патиланци“](https://www.facebook.com/patilantsi.ruse) в Русе. В рамките на два дни проведохме две четиричасови ателиета – едно с по-големите и едно с по-малките участници в театралната школа.
+
+<h3 class="sofia-year" id="bg-2024">2024</h3>
+
+<h4 class="sofia-event">10–13 октомври 2024 г. | <a href="https://2024.cirkolution.com/">ЦИРКОЛЮЦИЯ! Мини Арт Фест 13</a></h4>
+
+Клоунските ателиета в рамките на фестивала дадоха възможност на малки и големи да се докоснат до различни аспекти на клоунадата и физическата комедия.
+
+<h4 class="sofia-event">12 май 2024 г. | <a href="https://dramedytheatre.org/">Театър „Драмеди“</a>, София</h4>
+
+Гостуване в театралната школа на Цвета Балийска и среща с младите и талантливи театрали.
+
+<h4 class="sofia-event">27 януари, 6 април, 11 май и 8 юни 2024 г. | Мини Цирк, София</h4>
+
+През първата половина на годината продължихме започнатата през есента поредица от клоунски ателиета в Мини Цирк.
+
+В рамките на тези срещи изследвахме различни аспекти на клоунадата – физическата изразителност, преувеличението, емоциите, импровизацията, връзката с публиката и комичния потенциал на грешките ни.
+
+<h3 class="sofia-year" id="bg-2023">2023</h3>
+
+<h4 class="sofia-event">Октомври 2023 г. | Мини Цирк, София</h4>
+
+Начало на поредицата от клоунски ателиета в сътрудничество с [фондация „Мини Арт“](https://miniartfest.com/).
+
+<h4 class="sofia-event">12–13 май 2023 г. | Casa Libri, София</h4>
+
+Второ издание на ателието „Хумор, смях и клоун“.
+
+<h3 class="sofia-year" id="bg-2022">2022</h3>
+
+<h4 class="sofia-event">4–5 ноември 2022 г. | Casa Libri, София</h4>
+
+Първото ми клоунско ателие в България, посветено на хумора, физическия театър и клоунските техники.
+
+Оттук започна тази история.
+
+<div class="sofia-about">
+
+<h2 id="bg-about">За Титания Хаос</h2>
+
+За мен клоунадата е любов, свобода и игра. Титания Хаос, освен че е световноизвестна и пословична в града дива, е любопитна, нелепа, палава, уязвима и човечна.
+
+Повече за мен, за клоунадата и за основните неща в живота ще намериш на <a href="/">{{ frontmatter.sofiaHomeLabel }}</a>.
+
+До нови срещи и игри!
+
+Титания Хаос
+
+**P.S.**
+
+<p lang="de"><em>„Denn, um es endlich auf einmal herauszusagen, der Mensch spielt nur, wo er in voller Bedeutung des Worts Mensch ist, und er ist nur da ganz Mensch, wo er spielt.“</em></p>
+
+*„Защото, за да го кажем най-сетне направо, човекът играе само там, където е човек в пълния смисъл на думата, и е изцяло човек само там, където играе.“*
+
+Фридрих Шилер, „За естетическото възпитание на човека“, Петнадесето писмо, 1795 г. ([Оригинал на немски език](https://www.friedrich-schiller-archiv.de/ueber-die-aesthetische-erziehung-des-menschen/fuenfzehnter-brief/), превод от немски език с помощта на ИИ)
+
+</div>
+
+</section>
+
+<section class="sofia-language" id="english" lang="en" tabindex="-1" aria-labelledby="en-title">
+
+<header class="sofia-masthead">
+  <a class="sofia-brand" href="/">Titania Chaos</a>
+  <a lang="bg" href="#bulgarian">На български</a>
+</header>
+
+<header class="sofia-hero">
+  <div>
+    <h2 class="sofia-title" id="en-title">Let's play!</h2>
+    <p>Clown workshops to air out the soul with Titania Chaos in Sofia</p>
   </div>
-  <section id="english" lang="en" tabindex="-1" aria-labelledby="english-title">
-    <h2 id="english-title">Let’s play again!</h2>
-    <p class="sofia-subtitle">Three hours of clowning with <del>Titania</del> <strong>Nikos</strong> in Sofia</p>
-    <section class="nikos-english-update" aria-labelledby="nikos-english-title">
-      <p class="nikos-label">IMPORTANT UPDATE · 4 DECEMBER</p>
-      <h3 id="nikos-english-title">The workshop is going ahead!</h3>
-      <p><strong>Nikos is taking over the clowning baton.</strong></p>
-      <p>Titania has been struck down by a gang of germs — something the culprits will pay for with their lives. Fortunately, a particularly worthy replacement is taking over.</p>
-      <p><strong>Nikos</strong>, besides being Greek and <strong>very talented</strong>, has extensive experience in improvisation, clowning, flamenco and much more.</p>
-      <p>Join us today, <strong>4 December, from 17:00 to 20:00 at NEXUS Space</strong>, for three hours of play and light relief.</p>
-      <p class="nikos-credit">Photos above · © Cirkolution 2026</p>
-    </section>
-    <p>Hey!</p>
-    <p>Let’s get together for three hours of play, improvisation and laughter. We’ll let go of tension and rediscover a sense of ease and joy.</p>
-    <p><strong>What will we do?</strong></p>
-    <p>Through games and exercises, we’ll look for the funny side of everyday situations and ways to connect with ourselves and each other. We’ll also revel in our own silliness and humanity. In a word — it’ll be awesome!</p>
-    <p>No theatre or clowning experience is needed. The workshop is for amateurs and professionals alike.</p>
-    <p>Wear comfortable clothes that let you move freely.</p>
-    <p class="sofia-details">
-      <strong>Friday, 4 December 2026, 17:00–20:00 (Sofia time)</strong><br>
-      <a class="sofia-venue-link" href="https://nexusspace.eu" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 6h14M5 18h14"/></svg><span>Nexus Space | Urban recovery hub</span></a><br>
-        <a class="sofia-venue-link" href="https://www.google.com/maps/search/?api=1&amp;query=%D1%83%D0%BB.+%D0%9A%D0%BD%D1%8F%D0%B7+%D0%91%D0%BE%D1%80%D0%B8%D1%81+I+121%2C+%D0%A1%D0%BE%D1%84%D0%B8%D1%8F" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>121 Knyaz Boris I Street, Sofia</span></a><br>
-        Near Serdika metro station, “West Gate” exit<br>
-    </p>
-    <p>If we haven’t played together before, <a class="sofia-info-link" href="/workshops">read more about my clown workshops</a>.</p>
-    <p>Everyone invited is welcome, whatever they can afford. If you’d like to contribute, €35 is a guide. You can choose your own amount and pay via <a class="sofia-payment" href="https://revolut.me/titaniachaos">Revolut</a> or in cash on the day.</p>
-    <a class="contact-button" href="mailto:agent@tatianapetkova.com?subject=%D0%98%D1%81%D0%BA%D0%B0%D0%BC%20%D0%B4%D0%B0%20%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%B2%D0%B0%D0%BC%20%D0%B2%20%D0%BA%D0%BB%D0%BE%D1%83%D0%BD%D1%81%D0%BA%D0%B0%D1%82%D0%B0%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8%D0%BB%D0%BD%D0%B8%D1%86%D0%B0%20%D0%B2%20%D0%A1%D0%BE%D1%84%D0%B8%D1%8F">I’d like to join!</a>
-    <p class="sofia-registration-note">An empty email is enough to sign up — I’ll reply to confirm your place.</p>
-  </section>
-  <figure class="sofia-workshop-photo">
-    <img src="/images/media/workshop-sofia.webp" width="520" height="292" loading="lazy" alt="Участници в клоунско ателие в София позират заедно">
-  </figure>
+  <img src="/images/sofia-clown-invitation.webp" width="450" height="746" alt="Titania holding a microphone with one hand raised" loading="lazy">
+</header>
+
+Hey there!
+
+In November 2022, I held my first clown workshop in Sofia. Ever since, I've been working to give clowning a place in my hometown. As was to be expected, I've found friends and kindred spirits to run wild with and spread the most human thing we possess as a species: the smile!
+
+I particularly treasure those moments when something unexpected happens between people and everyone bursts out laughing, without anyone having set out to be funny.
+
+In our clown workshops, we use games and exercises to discover the comedy in everyday situations. We work with movement, eye contact, emotions and imagination, improvise and explore ways of connecting with our partners and the audience. We also take delight in our own foolishness and humanity. One of my favourite pastimes as a clown is finding complicated solutions to simple problems. For a clown, even sitting down on a chair can turn into an adventure.
+
+No previous experience in theatre or clowning is necessary. Amateurs and professionals looking to add new tools to their repertoire are equally welcome.
+
+Curious about what happens in a clown workshop? Come and play with us (or [read about it on my blog](/blog/clownworkshop))!
+
+<div class="sofia-upcoming">
+
+<h3 id="en-upcoming">When shall we play again?</h3>
+
+Perhaps in March 2027. I'll announce the date at least a month in advance.
+
+If you'd like me to let you know when there's a new date, drop me an email. And if you know someone you'd enjoy playing with, share this page with them.
+
+<a class="sofia-cta" href="mailto:agent@tatianapetkova.com?subject=I%27d%20like%20an%20invitation%20to%20the%20next%20clown%20workshop%20in%20Sofia">I'd love an invitation!</a>
+
+</div>
+
+<h3 id="en-archive">Where we've played so far</h3>
+
+Since my first workshop at Casa Libri in 2022, clowning has brought me together with people of all ages and from all walks of life. Some workshops are open to everyone, while others take place at theatre schools and festivals. Along the way, a small community has grown, and its members now continue to practise on their own.
+
+<nav class="sofia-years" aria-label="Jump to year"><a href="#en-2026">2026</a> <a href="#en-2025">2025</a> <a href="#en-2024">2024</a> <a href="#en-2023">2023</a> <a href="#en-2022">2022</a></nav>
+
+<h4 class="sofia-year" id="en-2026">2026</h4>
+
+<h5 class="sofia-event">4 December 2026 | NEXUS Space, Sofia</h5>
+
+This time, Titania was struck down by a gang of germs. Fortunately, Nikos came to the rescue and took over the workshop.
+
+For three hours, participants experimented with different ways of walking, everyday objects and improvised situations. An unwanted phone call, an odd encounter in a waiting room and two chairs all became starting points for improvisation.
+
+Thank you, Nikos!
+
+<h5 class="sofia-event">25–27 September 2026 | <a href="https://cirkolution.com/">CIRKOLUTION! Mini Art Fest 15</a></h5>
+
+For the third year running, a clown workshop with Titania Chaos was part of the international festival of contemporary and social circus at Toplocentrala.
+
+<h4 class="sofia-year" id="en-2025">2025</h4>
+
+<h5 class="sofia-event">2–5 October 2025 | <a href="https://2025.cirkolution.com/">CIRKOLUTION! Mini Art Fest 14</a></h5>
+
+Two workshops for clowning enthusiasts as part of the Cirkolution festival at Toplocentrala.
+
+<h5 class="sofia-event">16 March 2025 | ShiZi Chaos, Sofia</h5>
+
+Five hours devoted to humour, clowning and physical comedy at [ShiZi Chaos](https://www.shizi.bg).
+
+<h5 class="sofia-event">1–2 February 2025 | Patilantsi Theatre Company, Ruse</h5>
+
+At the invitation of theatre director Denitsa Doncheva, I worked with the young performers of [Patilantsi](https://www.facebook.com/patilantsi.ruse) in Ruse. We spent two days exploring clowning in two four-hour workshops, one with the older students and one with the younger ones.
+
+<h4 class="sofia-year" id="en-2024">2024</h4>
+
+<h5 class="sofia-event">10–13 October 2024 | <a href="https://2024.cirkolution.com/">CIRKOLUTION! Mini Art Fest 13</a></h5>
+
+The festival's clown workshops gave young and old alike a chance to explore different aspects of clowning and physical comedy.
+
+<h5 class="sofia-event">12 May 2024 | <a href="https://dramedytheatre.org/">Dramedy Theatre</a>, Sofia</h5>
+
+A visit to Tzveta Baliyska's theatre school to work with its talented young performers.
+
+<h5 class="sofia-event">27 January, 6 April, 11 May and 8 June 2024 | Mini Circus, Sofia</h5>
+
+During the first half of the year, we continued the series of clown workshops that had begun at Mini Circus the previous autumn.
+
+We explored physical expression, exaggeration, emotions, improvisation, our relationship with the audience and the comic potential of our mistakes.
+
+<h4 class="sofia-year" id="en-2023">2023</h4>
+
+<h5 class="sofia-event">October 2023 | Mini Circus, Sofia</h5>
+
+The beginning of a series of clown workshops in collaboration with the [Mini Art Foundation](https://miniartfest.com/).
+
+<h5 class="sofia-event">12–13 May 2023 | Casa Libri, Sofia</h5>
+
+The second edition of the Humour, Laughter and Clown workshop.
+
+<h4 class="sofia-year" id="en-2022">2022</h4>
+
+<h5 class="sofia-event">4–5 November 2022 | Casa Libri, Sofia</h5>
+
+My first clown workshop in Bulgaria, devoted to humour, physical theatre and clowning techniques.
+
+This is where the story began.
+
+<div class="sofia-about">
+
+<h3 id="en-about">About Titania Chaos</h3>
+
+To me, clowning is love, freedom and play. Titania Chaos, besides being a world-famous diva and something of a local legend, is curious, ridiculous, mischievous, vulnerable and human.
+
+More about me, clowning and the essential things in life can be found at <a href="/">{{ frontmatter.sofiaHomeLabel }}</a>.
+
+Until we meet and play again!
+
+Titania Chaos
+
+**P.S.**
+
+<p lang="de"><em>“Denn, um es endlich auf einmal herauszusagen, der Mensch spielt nur, wo er in voller Bedeutung des Worts Mensch ist, und er ist nur da ganz Mensch, wo er spielt.”</em></p>
+
+*“For, to put it plainly at last, a human being only plays when they are human in the fullest sense of the word, and they are only fully human when they play.”*
+
+Friedrich Schiller, *On the Aesthetic Education of Man*, Fifteenth Letter, 1795. ([German original](https://www.friedrich-schiller-archiv.de/ueber-die-aesthetische-erziehung-des-menschen/fuenfzehnter-brief/), English translation with the assistance of AI.)
+
+</div>
+
+</section>
+
 </main>
 
 <style>
-.nikos-update {
-  display: grid;
-  grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
-  gap: 2rem;
-  margin: 1.2rem 0 2rem;
-  padding: 1.5rem 0;
-  border-top: 3px solid var(--vp-c-brand-1);
-  border-bottom: 1px solid var(--vp-c-brand-1);
-}
-.nikos-update figure, .nikos-action { margin: 0; }
-.nikos-update h2, .nikos-english-update h3 {
-  color: var(--vp-c-brand-1);
-  font-size: clamp(1.7rem, 3vw, 2.4rem);
-  line-height: 1.12;
-  margin: 0.5rem 0;
-  letter-spacing: -0.03em;
-}
-.nikos-update p { font-size: 1rem; line-height: 1.55; }
-.sofia-invitation .nikos-label {
-  font-size: 0.75rem;
-  letter-spacing: 0.1em;
-  font-weight: 700;
-  color: var(--vp-c-brand-1);
-  margin-top: 0;
-}
-.nikos-update .nikos-lead { font-weight: 650; font-size: 1.15rem; }
-.nikos-update img {
-  width: 100%;
-  height: 430px;
-  object-fit: cover;
-  object-position: 50% 62%;
-}
-.nikos-update figcaption, .nikos-action figcaption, .nikos-credit {
-  font-size: 0.75rem;
-  color: var(--vp-c-text-2);
-  margin-top: 0.35rem;
-}
-.nikos-action { margin-bottom: 2rem; }
-.nikos-action img {
-  display: block;
-  width: 100%;
-  height: 380px;
-  object-fit: cover;
-  object-position: 50% 49%;
-}
-.sofia-subtitle del { text-decoration-thickness: 2px; opacity: 0.8; }
-@media (max-width: 640px) {
-  .nikos-update { grid-template-columns: 1fr; gap: 1rem; }
-  .nikos-update img { height: 320px; object-position: 50% 52%; }
-  .nikos-action img { height: 320px; }
-}
-
-.sofia-invitation {
-  max-width: 64rem;
+.sofia-workshops {
+  max-width: 52rem;
   margin-inline: auto;
-  padding: clamp(1rem, 4vw, 3rem);
+  padding: clamp(1.25rem, 5vw, 4rem);
   font-size: 1.0625rem;
   line-height: 1.65;
 }
-.sofia-masthead {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 0.85rem;
-}
-.sofia-masthead .sofia-brand {
-  font-size: 1rem;
-  font-weight: 600;
-}
-.sofia-masthead .sofia-brand:hover { color: var(--vp-c-brand-1); }
-.sofia-invitation .sofia-language,
-.sofia-invitation .sofia-payment,
-.sofia-invitation .sofia-info-link {
+
+.sofia-workshops a {
   color: var(--vp-c-brand-1);
   text-decoration: underline;
   text-underline-offset: 0.18em;
 }
-.sofia-invitation .sofia-language { font-size: 0.875rem; }
-.sofia-invitation .sofia-venue-link {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 0.4em;
-  max-width: 100%;
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 0.18em;
-}
-.sofia-venue-link svg {
-  flex: 0 0 1em;
-  width: 1em;
-  height: 1em;
-  align-self: flex-start;
-  margin-top: 0.3em;
-}
-.sofia-poster .sofia-venue-link:focus-visible {
-  outline-color: currentColor;
-}
-.sofia-poster {
-  display: grid;
-  grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
-  align-items: center;
-  background: #a51c39;
-  color: #fff7ed;
-}
-.sofia-poster-copy { padding: clamp(1.25rem, 5vw, 3.5rem); }
-.sofia-poster .sofia-kicker {
-  margin: 0;
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-.sofia-invitation h1 {
-  margin: 0.3em 0 0;
-  font-size: clamp(2.65rem, 7vw, 5.25rem);
-  font-weight: 800;
-  letter-spacing: -0.065em;
-  line-height: 0.99;
-}
-.sofia-invitation h2 {
-  font-size: clamp(2rem, 5vw, 3rem);
-  font-weight: 750;
-  line-height: 1.1;
-  letter-spacing: -0.04em;
-}
-.sofia-invitation p { margin: 0.85rem 0; }
-.sofia-invitation .sofia-subtitle { font-weight: 600; }
-.sofia-poster .sofia-details {
-  margin-bottom: 0;
-  padding-top: 0.9rem;
-  border-top: 1px solid #fff7ed80;
-  font-size: 0.95rem;
-}
-.sofia-poster .sofia-portrait {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: cover;
-  object-position: center top;
-}
-.sofia-letter,
-.sofia-invitation #english {
-  max-width: 39rem;
-  margin: clamp(1.75rem, 5vw, 3.5rem) auto 0;
-}
-.sofia-letter p:first-child {
-  color: var(--vp-c-brand-1);
-  font-size: 1.7rem;
-  font-weight: 750;
-}
-.sofia-invitation #english {
-  padding-top: 1.5rem;
-  border-top: 2px solid var(--vp-c-brand-1);
-  scroll-margin-top: 1rem;
-}
-.sofia-workshop-photo {
-  max-width: 39rem;
-  margin: clamp(1.75rem, 5vw, 3.5rem) auto 0;
-}
-.sofia-workshop-photo img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 520 / 244;
-  object-fit: cover;
-}
-.sofia-invitation .sofia-registration-note {
-  margin-top: 0.35rem;
-  font-size: 0.875rem;
-  color: var(--vp-c-text-2);
-}
-.sofia-invitation :focus-visible {
-  outline: 2px solid var(--vp-c-brand-1);
+
+.sofia-workshops :focus-visible {
+  outline: 2px solid currentColor;
   outline-offset: 4px;
 }
-@media (max-width: 640px) {
-  .sofia-poster { grid-template-columns: minmax(0, 1fr); }
-  .sofia-poster .sofia-portrait {
-    height: auto;
-    max-height: 19rem;
+
+.sofia-workshops p {
+  margin-block: 0 1rem;
+}
+
+.sofia-workshops .sofia-masthead {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid var(--vp-c-divider);
+  font-size: 0.9375rem;
+}
+
+.sofia-workshops .sofia-brand {
+  color: var(--vp-c-text-1);
+  font-weight: 650;
+}
+
+.sofia-workshops .sofia-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(6.5rem, 29%, 11rem);
+  align-items: center;
+  gap: clamp(1rem, 4vw, 2rem);
+  padding-block: clamp(2rem, 7vw, 3.5rem) 2rem;
+}
+
+.sofia-workshops .sofia-title {
+  margin: 0 0 1rem;
+  color: var(--vp-c-brand-1);
+  font-size: clamp(2.35rem, 8vw, 4.65rem);
+  font-weight: 750;
+  letter-spacing: -0.045em;
+  line-height: 1.02;
+}
+
+.sofia-workshops .sofia-hero img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+@media (max-width: 24rem) {
+  .sofia-workshops .sofia-hero {
+    grid-template-columns: 1fr;
   }
+
+  .sofia-workshops .sofia-hero img {
+    max-width: 9rem;
+  }
+}
+
+.sofia-workshops .sofia-hero p {
+  max-width: 25ch;
+  margin: 0;
+  font-size: clamp(1.3rem, 4vw, 2rem);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.sofia-workshops h2,
+.sofia-workshops h3 {
+  font-size: clamp(1.45rem, 4vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  margin-block: 0 1rem;
+}
+
+.sofia-workshops .sofia-upcoming {
+  margin-block: clamp(2rem, 6vw, 3.25rem);
+  padding: clamp(1.25rem, 4vw, 2rem);
+  border-inline-start: 3px solid var(--vp-c-brand-1);
+  background: var(--vp-c-bg-soft);
+}
+
+.sofia-workshops .sofia-upcoming p:last-child {
+  margin-bottom: 0;
+}
+
+.sofia-workshops .sofia-cta {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border: 1px solid currentColor;
+  border-radius: 0.25rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.sofia-workshops .sofia-cta:hover {
+  text-decoration: underline;
+}
+
+.sofia-workshops .sofia-years {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.25rem;
+}
+
+.sofia-workshops .sofia-year {
+  margin: 2.25rem 0 1rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--vp-c-divider);
+  color: var(--vp-c-brand-1);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.sofia-workshops .sofia-event {
+  margin: 1.4rem 0 0.4rem;
+  font-size: 1em;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.sofia-workshops .sofia-about,
+.sofia-workshops .sofia-language + .sofia-language {
+  margin-top: clamp(2.5rem, 8vw, 5rem);
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--vp-c-divider);
+}
+
+.sofia-workshops :is(.sofia-language, .sofia-year) {
+  scroll-margin-top: 1rem;
+}
+
+.sofia-workshops figure {
+  margin: 1rem 0 1.5rem;
+}
+
+.sofia-workshops figure img {
+  max-width: 100%;
+  height: auto;
+}
+
+.sofia-workshops figcaption {
+  margin-top: 0.4rem;
+  color: var(--vp-c-text-2);
+  font-size: 0.875rem;
 }
 </style>

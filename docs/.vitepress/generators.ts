@@ -122,6 +122,7 @@ const hreflang: Integration = {
       const known = new Set(items.map((i) => (i.url.startsWith('/') ? i.url : `/${i.url}`)))
       return items.map((item) => {
         const urlPath = item.url.startsWith('/') ? item.url : `/${item.url}`
+        if (urlPath === '/clown-sofia') return { ...item, ...sitemapMeta(urlPath) }
         const { slug } = splitLocale(urlPath)
         const links = LOCALES.flatMap((locale) => {
           const alt = slug === '/' ? `${locale.prefix}/` : `${locale.prefix}${slug}`

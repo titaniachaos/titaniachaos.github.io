@@ -33,12 +33,24 @@ onMounted(() => {
     <h1 class="sofia-title" id="bg-title">Да поиграем!</h1>
     <p>Клоунски ателиета за проветрение на душата с Титания Хаос в София</p>
   </div>
-  <img src="/images/sofia-clown-invitation.webp" width="450" height="746" alt="Титания с микрофон и вдигната ръка">
 </header>
+
+<nav class="sofia-intro-links" aria-label="На тази страница">
+  <a href="#bg-upcoming">Кога ще играем отново?</a>
+  <a href="#bg-archive">Къде сме играли досега</a>
+</nav>
+
+<figure class="sofia-intro-photo">
+  <img src="/images/sofia-archive/cirkolution-2024-intro-s.webp" srcset="/images/sofia-archive/cirkolution-2024-intro-s.webp 540w, /images/sofia-archive/cirkolution-2024-intro.webp 1400w" sizes="(max-width: 52rem) 90vw, 704px" width="540" height="360" alt="Титания лежи с разперени ръце на пода, а участниците в ателието стоят около нея">
+  <figcaption>Цирколюция 2024 · © Велико Балабанов</figcaption>
+</figure>
 
 Ехо!
 
 През ноември 2022 г. организирах първото си клоунско ателие в София. Оттогава насам работя за това клоунадата да намери своето място в родната ми София. Както можеше да се очаква, намерих приятели и съмишленици, с които да вилнеем и да разпространяваме най-човешкото, което имаме като вид: усмивката!
+
+<details class="sofia-intro-details">
+<summary>Повече за ателиетата</summary>
 
 За мен особено ценни са моментите, в които между хората възниква нещо непредвидено и всички се разсмиваме, без никой да е имал намерение да бъде смешен.
 
@@ -47,6 +59,8 @@ onMounted(() => {
 Не е необходим предварителен опит в театъра или клоунадата. Добре дошли са както любители, така и професионалисти, които искат да обогатят работния си инструментариум.
 
 Ако си любопитен какво се случва в едно клоунско ателие, заповядай да поиграем заедно (или [прочети тук](/bg/blog/clownworkshop))!
+
+</details>
 
 <div class="sofia-upcoming">
 
@@ -210,12 +224,24 @@ onMounted(() => {
     <h2 class="sofia-title" id="en-title">Let's play!</h2>
     <p>Clown workshops to air out the soul with Titania Chaos in Sofia</p>
   </div>
-  <img src="/images/sofia-clown-invitation.webp" width="450" height="746" alt="Titania holding a microphone with one hand raised" loading="lazy">
 </header>
+
+<nav class="sofia-intro-links" aria-label="On this page">
+  <a href="#en-upcoming">When shall we play again?</a>
+  <a href="#en-archive">Where we've played so far</a>
+</nav>
+
+<figure class="sofia-intro-photo">
+  <img src="/images/sofia-archive/cirkolution-2024-intro-s.webp" srcset="/images/sofia-archive/cirkolution-2024-intro-s.webp 540w, /images/sofia-archive/cirkolution-2024-intro.webp 1400w" sizes="(max-width: 52rem) 90vw, 704px" width="540" height="360" alt="Titania lies on the floor with her arms outstretched while workshop participants stand around her" loading="lazy">
+  <figcaption>Cirkolution 2024 · © Veliko Balabanov</figcaption>
+</figure>
 
 Hey there!
 
 In November 2022, I held my first clown workshop in Sofia. Ever since, I've been working to give clowning a place in my hometown. As was to be expected, I've found friends and kindred spirits to run wild with and spread the most human thing we possess as a species: the smile!
+
+<details class="sofia-intro-details">
+<summary>More about the workshops</summary>
 
 I particularly treasure those moments when something unexpected happens between people and everyone bursts out laughing, without anyone having set out to be funny.
 
@@ -224,6 +250,8 @@ In our clown workshops, we use games and exercises to discover the comedy in eve
 No previous experience in theatre or clowning is necessary. Amateurs and professionals looking to add new tools to their repertoire are equally welcome.
 
 Curious about what happens in a clown workshop? Come and play with us (or [read about it on my blog](/blog/clownworkshop))!
+
+</details>
 
 <div class="sofia-upcoming">
 
@@ -418,11 +446,7 @@ Friedrich Schiller, *On the Aesthetic Education of Man*, Fifteenth Letter, 1795.
 }
 
 .sofia-workshops .sofia-hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(6.5rem, 29%, 11rem);
-  align-items: center;
-  gap: clamp(1rem, 4vw, 2rem);
-  padding-block: clamp(2rem, 7vw, 3.5rem) 2rem;
+  padding-block: clamp(1.75rem, 5vw, 3rem) 1.15rem;
 }
 
 .sofia-workshops .sofia-title {
@@ -434,25 +458,8 @@ Friedrich Schiller, *On the Aesthetic Education of Man*, Fifteenth Letter, 1795.
   line-height: 1.02;
 }
 
-.sofia-workshops .sofia-hero img {
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  object-position: center 35%;
-}
-
-@media (max-width: 24rem) {
-  .sofia-workshops .sofia-hero {
-    grid-template-columns: 1fr;
-  }
-
-  .sofia-workshops .sofia-hero img {
-    max-width: 9rem;
-  }
-}
-
 .sofia-workshops .sofia-hero p {
-  max-width: 25ch;
+  max-width: 36ch;
   margin: 0;
   font-size: clamp(1.3rem, 4vw, 2rem);
   font-weight: 600;
@@ -466,6 +473,27 @@ Friedrich Schiller, *On the Aesthetic Education of Man*, Fifteenth Letter, 1795.
   letter-spacing: -0.025em;
   line-height: 1.2;
   margin-block: 0 1rem;
+}
+
+.sofia-workshops .sofia-intro-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.4rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid var(--vp-c-divider);
+  font-size: 0.9375rem;
+}
+
+.sofia-workshops .sofia-intro-details summary {
+  width: fit-content;
+  color: var(--vp-c-brand-1);
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.sofia-workshops .sofia-intro-details[open] summary {
+  margin-bottom: 1rem;
 }
 
 .sofia-workshops .sofia-upcoming {

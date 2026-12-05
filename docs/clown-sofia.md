@@ -134,7 +134,7 @@ onMounted(() => {
 
 За мен клоунадата е любов, свобода и игра. Титания Хаос, освен че е световноизвестна и пословична в града дива, е любопитна, нелепа, палава, уязвима и човечна.
 
-Повече за мен, за клоунадата и за основните неща в живота ще намериш на [www.titaniachaos.com](https://www.titaniachaos.com).
+Повече за мен, за клоунадата и за основните неща в живота ще намериш на <a href="/">{{ frontmatter.sofiaHomeLabel }}</a>.
 
 До нови срещи и игри!
 
@@ -265,7 +265,7 @@ This is where the story began.
 
 To me, clowning is love, freedom and play. Titania Chaos, besides being a world-famous diva and something of a local legend, is curious, ridiculous, mischievous, vulnerable and human.
 
-More about me, clowning and the essential things in life can be found at [www.titaniachaos.com](https://www.titaniachaos.com).
+More about me, clowning and the essential things in life can be found at <a href="/">{{ frontmatter.sofiaHomeLabel }}</a>.
 
 Until we meet and play again!
 

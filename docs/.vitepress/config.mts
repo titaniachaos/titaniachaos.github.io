@@ -149,6 +149,10 @@ export default defineConfig({
   // JSON-LD, which is exactly the sort of thing that looks fine in a browser
   // and is wrong in a search result.
   transformPageData(pageData) {
+    if (pageData.relativePath === 'clown-sofia.md') {
+      const hostname = new URL(HOSTNAME).hostname
+      pageData.frontmatter.sofiaHomeLabel = process.env.SITE_ORIGIN ? hostname : `www.${hostname}`
+    }
     const params = pageData.params as { title?: string; description?: string } | undefined
     if (!params?.title) return
     pageData.title = params.title

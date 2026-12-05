@@ -80,11 +80,21 @@ onMounted(() => {
 
 За трета поредна година клоунско ателие с Титания Хаос бе част от програмата на международния фестивал за съвременен и социален цирк в Топлоцентрала.
 
+<figure class="sofia-photo">
+  <img src="/images/sofia-archive/cirkolution-2026-s.webp" srcset="/images/sofia-archive/cirkolution-2026-s.webp 400w, /images/sofia-archive/cirkolution-2026.webp 1100w" sizes="(max-width: 52rem) 90vw, 704px" width="400" height="259" loading="lazy" decoding="async" alt="Участници се движат по сцената на Топлоцентрала">
+  <figcaption>25–27 септември 2026 г. · © Цирколюция</figcaption>
+</figure>
+
 <h3 class="sofia-year" id="bg-2025">2025</h3>
 
 <h4 class="sofia-event">2–5 октомври 2025 г. | <a href="https://2025.cirkolution.com/">ЦИРКОЛЮЦИЯ! Мини Арт Фест 14</a></h4>
 
 Две ателиета за любителите на клоунадата в рамките на фестивала Цирколюция в Топлоцентрала.
+
+<figure class="sofia-photo sofia-portrait-photo">
+  <img src="/images/sofia-archive/cirkolution-2025-s.webp" srcset="/images/sofia-archive/cirkolution-2025-s.webp 400w, /images/sofia-archive/cirkolution-2025.webp 1100w" sizes="(max-width: 30rem) 90vw, 420px" width="400" height="474" loading="lazy" decoding="async" alt="Титания с червен нос пред участниците в ателието">
+  <figcaption>2–5 октомври 2025 г. · © Велико Балабанов</figcaption>
+</figure>
 
 <h4 class="sofia-event">16 март 2025 г. | ШиЗи ХаоС, София</h4>
 
@@ -93,6 +103,17 @@ onMounted(() => {
 <h4 class="sofia-event">1–2 февруари 2025 г. | Театрална компания „Патиланци“, Русе</h4>
 
 По покана на режисьорката Деница Дончева гостувах на младите театрали от [„Патиланци“](https://www.facebook.com/patilantsi.ruse) в Русе. В рамките на два дни проведохме две четиричасови ателиета – едно с по-големите и едно с по-малките участници в театралната школа.
+
+<div class="sofia-photo-group sofia-photo-group-2">
+<figure class="sofia-photo">
+  <img src="/images/sofia-archive/patilantsi-february-2025-1-s.webp" srcset="/images/sofia-archive/patilantsi-february-2025-1-s.webp 400w, /images/sofia-archive/patilantsi-february-2025-1.webp 1100w" sizes="(max-width: 40rem) 90vw, 345px" width="400" height="300" loading="lazy" decoding="async" alt="Млади театрали от „Патиланци“ позират с Титания">
+  <figcaption>1–2 февруари 2025 г.</figcaption>
+</figure>
+<figure class="sofia-photo">
+  <img src="/images/sofia-archive/patilantsi-february-2025-2-s.webp" srcset="/images/sofia-archive/patilantsi-february-2025-2-s.webp 400w, /images/sofia-archive/patilantsi-february-2025-2.webp 1100w" sizes="(max-width: 40rem) 90vw, 345px" width="400" height="300" loading="lazy" decoding="async" alt="Група от „Патиланци“ позира в репетиционната зала">
+  <figcaption>1–2 февруари 2025 г.</figcaption>
+</figure>
+</div>
 
 <h3 class="sofia-year" id="bg-2024">2024</h3>
 
@@ -104,17 +125,42 @@ onMounted(() => {
 
 Гостуване в театралната школа на Цвета Балийска и среща с младите и талантливи театрали.
 
+<figure class="sofia-photo sofia-portrait-photo">
+  <img src="/images/sofia-archive/dramedy-may-2024-s.webp" srcset="/images/sofia-archive/dramedy-may-2024-s.webp 400w, /images/sofia-archive/dramedy-may-2024.webp 1100w" sizes="(max-width: 30rem) 90vw, 420px" width="400" height="368" loading="lazy" decoding="async" alt="Млади театрали от „Драмеди“ позират с вдигнати ръце">
+  <figcaption>12 май 2024 г.</figcaption>
+</figure>
+
 <h4 class="sofia-event">27 януари, 6 април, 11 май и 8 юни 2024 г. | Мини Цирк, София</h4>
 
 През първата половина на годината продължихме започнатата през есента поредица от клоунски ателиета в Мини Цирк.
 
 В рамките на тези срещи изследвахме различни аспекти на клоунадата – физическата изразителност, преувеличението, емоциите, импровизацията, връзката с публиката и комичния потенциал на грешките ни.
 
+<div class="sofia-photo-group sofia-photo-group-3">
+<figure class="sofia-photo">
+  <img src="/images/sofia-archive/mini-circus-january-2024-s.webp" srcset="/images/sofia-archive/mini-circus-january-2024-s.webp 400w, /images/sofia-archive/mini-circus-january-2024.webp 1100w" sizes="(max-width: 40rem) 90vw, 224px" width="400" height="300" loading="lazy" decoding="async" alt="Участници с червени носове позират в Мини Цирк">
+  <figcaption>27 януари 2024 г.</figcaption>
+</figure>
+<figure class="sofia-photo">
+  <img src="/images/sofia-archive/mini-circus-may-2024-s.webp" srcset="/images/sofia-archive/mini-circus-may-2024-s.webp 400w, /images/sofia-archive/mini-circus-may-2024.webp 1100w" sizes="(max-width: 40rem) 90vw, 224px" width="400" height="258" loading="lazy" decoding="async" alt="Участници с червени носове позират седнали и прави">
+  <figcaption>11 май 2024 г.</figcaption>
+</figure>
+<figure class="sofia-photo">
+  <img src="/images/sofia-archive/mini-circus-june-2024-s.webp" srcset="/images/sofia-archive/mini-circus-june-2024-s.webp 400w, /images/sofia-archive/mini-circus-june-2024.webp 1100w" sizes="(max-width: 40rem) 90vw, 224px" width="400" height="300" loading="lazy" decoding="async" alt="Усмихната група с червени носове маха към камерата">
+  <figcaption>8 юни 2024 г.</figcaption>
+</figure>
+</div>
+
 <h3 class="sofia-year" id="bg-2023">2023</h3>
 
 <h4 class="sofia-event">Октомври 2023 г. | Мини Цирк, София</h4>
 
 Начало на поредицата от клоунски ателиета в сътрудничество с [фондация „Мини Арт“](https://miniartfest.com/).
+
+<figure class="sofia-photo">
+  <img src="/images/sofia-archive/mini-circus-october-2023-s.webp" srcset="/images/sofia-archive/mini-circus-october-2023-s.webp 400w, /images/sofia-archive/mini-circus-october-2023.webp 1100w" sizes="(max-width: 52rem) 90vw, 704px" width="400" height="286" loading="lazy" decoding="async" alt="Участници в пъстри костюми и с червени носове позират заедно">
+  <figcaption>Октомври 2023 г.</figcaption>
+</figure>
 
 <h4 class="sofia-event">12–13 май 2023 г. | Casa Libri, София</h4>
 
@@ -211,11 +257,21 @@ Thank you, Nikos!
 
 For the third year running, a clown workshop with Titania Chaos was part of the international festival of contemporary and social circus at Toplocentrala.
 
+<figure class="sofia-photo">
+  <img src="/images/sofia-archive/cirkolution-2026-s.webp" srcset="/images/sofia-archive/cirkolution-2026-s.webp 400w, /images/sofia-archive/cirkolution-2026.webp 1100w" sizes="(max-width: 52rem) 90vw, 704px" width="400" height="259" loading="lazy" decoding="async" alt="Participants moving across the stage at Toplocentrala">
+  <figcaption>25–27 September 2026 · © Cirkolution</figcaption>
+</figure>
+
 <h4 class="sofia-year" id="en-2025">2025</h4>
 
 <h5 class="sofia-event">2–5 October 2025 | <a href="https://2025.cirkolution.com/">CIRKOLUTION! Mini Art Fest 14</a></h5>
 
 Two workshops for clowning enthusiasts as part of the Cirkolution festival at Toplocentrala.
+
+<figure class="sofia-photo sofia-portrait-photo">
+  <img src="/images/sofia-archive/cirkolution-2025-s.webp" srcset="/images/sofia-archive/cirkolution-2025-s.webp 400w, /images/sofia-archive/cirkolution-2025.webp 1100w" sizes="(max-width: 30rem) 90vw, 420px" width="400" height="474" loading="lazy" decoding="async" alt="Titania wearing a red nose in front of the workshop participants">
+  <figcaption>2–5 October 2025 · © Veliko Balabanov</figcaption>
+</figure>
 
 <h5 class="sofia-event">16 March 2025 | ShiZi Chaos, Sofia</h5>
 
@@ -224,6 +280,17 @@ Five hours devoted to humour, clowning and physical comedy at [ShiZi Chaos](http
 <h5 class="sofia-event">1–2 February 2025 | Patilantsi Theatre Company, Ruse</h5>
 
 At the invitation of theatre director Denitsa Doncheva, I worked with the young performers of [Patilantsi](https://www.facebook.com/patilantsi.ruse) in Ruse. We spent two days exploring clowning in two four-hour workshops, one with the older students and one with the younger ones.
+
+<div class="sofia-photo-group sofia-photo-group-2">
+<figure class="sofia-photo">
+  <img src="/images/sofia-archive/patilantsi-february-2025-1-s.webp" srcset="/images/sofia-archive/patilantsi-february-2025-1-s.webp 400w, /images/sofia-archive/patilantsi-february-2025-1.webp 1100w" sizes="(max-width: 40rem) 90vw, 345px" width="400" height="300" loading="lazy" decoding="async" alt="Young Patilantsi performers posing with Titania">
+  <figcaption>1–2 February 2025</figcaption>
+</figure>
+<figure class="sofia-photo">
+  <img src="/images/sofia-archive/patilantsi-february-2025-2-s.webp" srcset="/images/sofia-archive/patilantsi-february-2025-2-s.webp 400w, /images/sofia-archive/patilantsi-february-2025-2.webp 1100w" sizes="(max-width: 40rem) 90vw, 345px" width="400" height="300" loading="lazy" decoding="async" alt="A Patilantsi group posing in the rehearsal room">
+  <figcaption>1–2 February 2025</figcaption>
+</figure>
+</div>
 
 <h4 class="sofia-year" id="en-2024">2024</h4>
 
@@ -235,17 +302,42 @@ The festival's clown workshops gave young and old alike a chance to explore diff
 
 A visit to Tzveta Baliyska's theatre school to work with its talented young performers.
 
+<figure class="sofia-photo sofia-portrait-photo">
+  <img src="/images/sofia-archive/dramedy-may-2024-s.webp" srcset="/images/sofia-archive/dramedy-may-2024-s.webp 400w, /images/sofia-archive/dramedy-may-2024.webp 1100w" sizes="(max-width: 30rem) 90vw, 420px" width="400" height="368" loading="lazy" decoding="async" alt="Young Dramedy performers posing with their arms raised">
+  <figcaption>12 May 2024</figcaption>
+</figure>
+
 <h5 class="sofia-event">27 January, 6 April, 11 May and 8 June 2024 | Mini Circus, Sofia</h5>
 
 During the first half of the year, we continued the series of clown workshops that had begun at Mini Circus the previous autumn.
 
 We explored physical expression, exaggeration, emotions, improvisation, our relationship with the audience and the comic potential of our mistakes.
 
+<div class="sofia-photo-group sofia-photo-group-3">
+<figure class="sofia-photo">
+  <img src="/images/sofia-archive/mini-circus-january-2024-s.webp" srcset="/images/sofia-archive/mini-circus-january-2024-s.webp 400w, /images/sofia-archive/mini-circus-january-2024.webp 1100w" sizes="(max-width: 40rem) 90vw, 224px" width="400" height="300" loading="lazy" decoding="async" alt="Participants wearing red noses pose at Mini Circus">
+  <figcaption>27 January 2024</figcaption>
+</figure>
+<figure class="sofia-photo">
+  <img src="/images/sofia-archive/mini-circus-may-2024-s.webp" srcset="/images/sofia-archive/mini-circus-may-2024-s.webp 400w, /images/sofia-archive/mini-circus-may-2024.webp 1100w" sizes="(max-width: 40rem) 90vw, 224px" width="400" height="258" loading="lazy" decoding="async" alt="Participants in red noses pose seated and standing">
+  <figcaption>11 May 2024</figcaption>
+</figure>
+<figure class="sofia-photo">
+  <img src="/images/sofia-archive/mini-circus-june-2024-s.webp" srcset="/images/sofia-archive/mini-circus-june-2024-s.webp 400w, /images/sofia-archive/mini-circus-june-2024.webp 1100w" sizes="(max-width: 40rem) 90vw, 224px" width="400" height="300" loading="lazy" decoding="async" alt="A smiling group in red noses waves at the camera">
+  <figcaption>8 June 2024</figcaption>
+</figure>
+</div>
+
 <h4 class="sofia-year" id="en-2023">2023</h4>
 
 <h5 class="sofia-event">October 2023 | Mini Circus, Sofia</h5>
 
 The beginning of a series of clown workshops in collaboration with the [Mini Art Foundation](https://miniartfest.com/).
+
+<figure class="sofia-photo">
+  <img src="/images/sofia-archive/mini-circus-october-2023-s.webp" srcset="/images/sofia-archive/mini-circus-october-2023-s.webp 400w, /images/sofia-archive/mini-circus-october-2023.webp 1100w" sizes="(max-width: 52rem) 90vw, 704px" width="400" height="286" loading="lazy" decoding="async" alt="Participants in colourful costumes and red noses pose together">
+  <figcaption>October 2023</figcaption>
+</figure>
 
 <h5 class="sofia-event">12–13 May 2023 | Casa Libri, Sofia</h5>
 
@@ -438,8 +530,35 @@ Friedrich Schiller, *On the Aesthetic Education of Man*, Fifteenth Letter, 1795.
 }
 
 .sofia-workshops figure img {
+  display: block;
+  width: 100%;
   max-width: 100%;
   height: auto;
+}
+
+.sofia-workshops .sofia-portrait-photo {
+  max-width: 26.25rem;
+}
+
+.sofia-workshops .sofia-photo-group {
+  display: grid;
+  gap: 1rem;
+  margin-block: 1rem 1.5rem;
+}
+
+.sofia-workshops .sofia-photo-group figure {
+  min-width: 0;
+  margin: 0;
+}
+
+@media (min-width: 40rem) {
+  .sofia-workshops .sofia-photo-group-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sofia-workshops .sofia-photo-group-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 .sofia-workshops figcaption {

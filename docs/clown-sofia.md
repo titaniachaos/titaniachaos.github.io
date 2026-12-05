@@ -10,7 +10,7 @@ search: false
 import { onMounted, watchPostEffect } from 'vue'
 import { useData } from 'vitepress'
 
-const { lang, page } = useData()
+const { frontmatter, lang, page } = useData()
 
 onMounted(() => {
   watchPostEffect(() => {
